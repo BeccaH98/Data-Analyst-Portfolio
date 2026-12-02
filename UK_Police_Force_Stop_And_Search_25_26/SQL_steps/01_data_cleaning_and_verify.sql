@@ -36,14 +36,14 @@ SELECT *
 FROM stop_and_search_raw
 LIMIT 100;
 
--- 3. Audit boolean candidate columns before casting
+-- 3. verify boolean columns before casting
 SELECT DISTINCT 
 	part_of_policing_operation,
 	outcome_linked_to_object,
 	removal_outer_clothing
 FROM stop_and_search_raw;
 
--- 4. Audit non-null counts across columns to identify empty/nullable fields
+-- 4. Verify non-null counts across columns to identify empty/nullable fields
 SELECT
 	COUNT(*) AS total_rows,
 	COUNT(policing_operation) AS has_policing_op,
