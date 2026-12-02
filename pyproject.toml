@@ -1,0 +1,16 @@
+[project]
+name = "data-analyst-portfolio"
+version = "0.1.0"
+description = "Data analysis portfolio projects"
+requires-python = ">=3.14"
+dependencies = [
+    "dbt-postgres",
+    "pandas",
+    "sqlfluff"
+]
+
+[tool.uv]
+package = false
+
+[tool.sqlfluff.core]
+dialect = "postgres"
