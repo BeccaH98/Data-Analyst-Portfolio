@@ -32,7 +32,7 @@ Below will contain a repository to showcase the skills I have learnt and develop
 
 An end-to-end data analysis project examining **490,063** stop and search records across **41** UK police forces using **Python** for data consolidation and **PostgreSQL** for data cleaning, validation, and exploratory SQL analysis.
 
-### Data Source: UK Home Office / Police UK Open Data https://data.police.uk/data/, covering 12 months of Stop and Search records across all UK police forces (September 2025 - September 2026). Due to GitHub file size limits, the consolidated master CSV is excluded from version control; all SQL cleaning, transformation, and analysis scripts are provided in this repository
+Data Source: UK Home Office / Police UK Open Data https://data.police.uk/data/, covering 12 months of Stop and Search records across all UK police forces (September 2025 - September 2026). Due to GitHub file size limits, the consolidated master CSV is excluded from version control; all SQL cleaning, transformation, and analysis scripts are provided in this repository
 
 
 ---
