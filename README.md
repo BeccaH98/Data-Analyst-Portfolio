@@ -28,7 +28,7 @@ Below will contain a repository to showcase the skills I have learnt and develop
 
 ### *SQL*
 
-## [UK Police Stop and Search Analysis (2025–2026)](https://github.com/BeccaH98/UK_Police_Force_Stop_And_Search_25_26)
+## [UK Police Stop and Search Analysis (2025–2026)](https://github.com/BeccaH98/Data-Analyst-Portfolio/tree/main/UK_Police_Force_Stop_And_Search_25_26)
 
 An end-to-end data analysis project examining **490,063** stop and search records across **41** UK police forces using **Python** for data consolidation and **PostgreSQL** for data cleaning, validation, and exploratory SQL analysis.
 
