@@ -11,6 +11,16 @@ Whether working independently or collaborating across teams, I enjoy investigati
 Below will contain a repository to showcase the skills I have learnt and developed, share projects and gather feedback in Data Analytics.
 
 ---
+## Table of Contents
+- [Technical Skills](#Technical-Skills])
+- [Portfolio Projects](#Portfolio-Projects)
+    - [SQL](#SQL)
+        - [UK Police Stop and Search Analysis](#UK-Police-Stop-and-Search-Analysis-(2025–2026))
+    - [Python](#Python)
+    - [R](#R)
+- [Education](#Education)
+- [Contact Links](#Contact-Links)
+
 
 ## Technical Skills
 
