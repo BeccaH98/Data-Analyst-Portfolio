@@ -49,16 +49,17 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 6. **Legislation:** Which statutory powers are most commonly used nationally, and how does primary legislation vary by police force?
 
 ## Methodology 
-Importation and cleaning: Merged multi-month (September 2025 - 2026) csv data files from data.police.uk; Standardised missing fields to 'Not Stated' using the COALESCE clause. Used CAST (::) clause in PostgreSQL to cast the dates to DATE.
-Analysis: Used COUNT(*), FILTER (WHERE..), OVER() and OVER(PARTITION BY..), HAVING, DATE_TRUNC, DISTINCT ON, GROUP BY and ORDER BY
+- Importation and cleaning: Merged multi-month (September 2025 - 2026) csv data files from data.police.uk; Standardised missing fields to 'Not Stated' using the COALESCE clause. Used CAST (::) clause in PostgreSQL to cast the dates to DATE.
+- Analysis: Used COUNT(*), FILTER (WHERE..), OVER() and OVER(PARTITION BY..), HAVING, DATE_TRUNC, DISTINCT ON, GROUP BY and ORDER BY
 
 ## Outcomes
+ - Metropolitan has the highest stop and search rate of 118,980 searches accounting for 24.28% of the data
  - 65.90% (322,960) resulted in no further action and 15.07% (73,850) in arrests
  - Nationally, 21.10% of searches linked to the reason the search was being done (object)
  - Controlled Drugs accounted for 56.17% (275,253) of searches
  - Stolen Goods accounted for the highest arrest rate of 24.32% (51,686 searches)
  - Males made up 78.19% (383,191) of searches with an arrest rate of 15.74%
- - over 34 year olds had the highest volume of searchs with 27.88%
+ - Over 34 year olds had the highest volume of searchs with 27.88%
  - 59.76% of searched individuals were visually classified as White by officers
  - 48.99% of searched individuals were White - English/Welsh/Scottish/Northern Irish/British
  - April 2026 has the highest month of searches at 46,165 nationally
