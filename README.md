@@ -28,7 +28,7 @@ Below will contain a repository to showcase the skills I have learnt and develop
 
 ### *SQL*
 
-# [UK Police Stop and Search Analysis (2025–2026)](https://github.com/BeccaH98/UK_Police_Force_Stop_And_Search_25_26)
+## [UK Police Stop and Search Analysis (2025–2026)](https://github.com/BeccaH98/UK_Police_Force_Stop_And_Search_25_26)
 
 An end-to-end data analysis project examining **490,063** stop and search records across **41** UK police forces using **Python** for data consolidation and **PostgreSQL** for data cleaning, validation, and exploratory SQL analysis.
 
@@ -45,7 +45,7 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 5. **Monthly Trends:** How do search volumes fluctuate month over month, and when do seasonal peaks and troughs occur?
 6. **Legislation:** Which statutory powers are most commonly used nationally, and how does primary legislation vary by police force?
 
-# Methodology 
+## Methodology 
 Importation and cleaning: Merged multi-month (September 2025 - 2026) csv data files from data.police.uk; Standardised missing fields to 'Not Stated' using the COALESCE clause. Used CAST (::) clause in PostgreSQL to cast the dates to DATE.
 Analysis: Used COUNT(*), FILTER (WHERE..), OVER() and OVER(PARTITION BY..), HAVING, DATE_TRUNC, DISTINCT ON, GROUP BY and ORDER BY
 
