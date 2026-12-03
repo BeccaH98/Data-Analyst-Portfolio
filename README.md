@@ -83,6 +83,11 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 ### *R*
 *Projects coming soon*
 
+## Interactive Dashboard
+
+[![UK Police Stop & Search Dashboard](Police-Dashboard-Preview.png)](https://public.tableau.com/shared/M9NR4Z4DT?:display_count=n&:origin=viz_share_link)
+
+
 ## Education
 
 **University of Kent (2019 - 2024)**
@@ -97,5 +102,6 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 ## Contact/Links
 - [*GitHub*](https://github.com/BeccaH98)
 - [*LinkedIn*](https://www.linkedin.com/in/rebecca-hawes-2112b1231/)
+- [*Tableau*](https://public.tableau.com/app/profile/rebecca.hawes/vizzes)
 
 ----
