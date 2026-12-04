@@ -85,7 +85,7 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 
 ## Interactive Dashboard
 
-[![UK Police Stop & Search Dashboard](Police-Dashboard-Preview.png)](https://public.tableau.com/shared/M9NR4Z4DT?:display_count=n&:origin=viz_share_link)
+[![UK Police Stop & Search Dashboard](Tableau/Police-Dashboard-Preview.png)](https://public.tableau.com/shared/M9NR4Z4DT?:display_count=n&:origin=viz_share_link)
 
 
 ## Education
@@ -104,4 +104,15 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 - [*LinkedIn*](https://www.linkedin.com/in/rebecca-hawes-2112b1231/)
 - [*Tableau*](https://public.tableau.com/app/profile/rebecca.hawes/vizzes)
 
-----
+
+## Certificates and Badges
+
+### Coursera
+ - **[Foundations: Data, Data, Everywhere](Certificates/Coursera%20MQHFGVZMCX7T.pdf)**
+ - **[Ask Questions to Make Data-Driven Decisions](Certificates/Coursera%20FZCQT32XEF0O.pdf)**
+ - **[Prepare Data for Exploration](Certificates/Coursera%20KHWEO1QG4LIF.pdf)**
+ - **[Process Data from Dirty to Clean](Certificates/Coursera%20P0TMVURA63GO.pdf)**
+ - **[Analyze Data to Answer Questions](Certificates/Coursera%20DVY1676U9TH4.pdf)**
+
+### dbt
+- **[dbt Fundamentals](Certificates/dbt%20Fundamentals%20Badge.png)**
