@@ -108,6 +108,7 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
 ## Certificates and Badges
 
 ### Coursera
+#### Google Data Analytics Professional Certificates:
  - **[Foundations: Data, Data, Everywhere](Certificates/Coursera%20MQHFGVZMCX7T.pdf)**
  - **[Ask Questions to Make Data-Driven Decisions](Certificates/Coursera%20FZCQT32XEF0O.pdf)**
  - **[Prepare Data for Exploration](Certificates/Coursera%20KHWEO1QG4LIF.pdf)**
