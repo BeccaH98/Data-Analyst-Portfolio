@@ -113,6 +113,7 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
  - **[Prepare Data for Exploration](Certificates/Coursera%20KHWEO1QG4LIF.pdf)**
  - **[Process Data from Dirty to Clean](Certificates/Coursera%20P0TMVURA63GO.pdf)**
  - **[Analyze Data to Answer Questions](Certificates/Coursera%20DVY1676U9TH4.pdf)**
+ - **[Sharing Data Through the Art of Visualisation](Certificates/Coursera%20RA5GNV61CYH9.pdf)**
  - **[Introduction to Data Analysis Using Python](Certificates/Coursera%20KDFKBLU2HKLH.pdf)**
 
 ### dbt
