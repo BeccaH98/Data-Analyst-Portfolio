@@ -29,7 +29,7 @@ Below will contain a repository to showcase the skills I have learnt and develop
 - **Data Visulisations:** Tableau *(in progress)*, Power BI *(in progress)*
 - **Certifications:**
     - [*dbt Fundamentals*](https://learn.getdbt.com/courses/dbt-fundamentals) - dbt Labs
-    - [*Google Data Analytics Professional Certificate*](https://www.coursera.org/professional-certificates/google-data-analytics) - Coursera *(in progress)*
+    - [*Google Data Analytics Professional Certificate*](https://www.coursera.org/professional-certificates/google-data-analytics) - Coursera 
     - [*Essential Design Principles for Tableau*](https://www.coursera.org/learn/dataviz-design) - Coursera *(in progress)*
     - [*Expressway to Data Science: Python Programming Specialisation*](https://www.coursera.org/specializations/python-programming-data-science) - Coursera *(in progress)*
 
@@ -116,6 +116,10 @@ The goal of this project is to evaluate operational patterns, disposal outcomes,
  - **[Analyze Data to Answer Questions](Certificates/Coursera%20DVY1676U9TH4.pdf)**
  - **[Sharing Data Through the Art of Visualisation](Certificates/Coursera%20RA5GNV61CYH9.pdf)**
  - **[Introduction to Data Analysis Using Python](Certificates/Coursera%20KDFKBLU2HKLH.pdf)**
+ - **[Google Data Analytics Capstone](Certificates/Coursera%20I0J252VKMX8U.pdf)**
+ - **[Accelerating Your Job Search with AI](Certificates/Coursera%20EYUEXGYI079J.pdf)**
+
+ - **[Google Data Analytics Professional Certificate](Certificates/GoogleDataAnalyticsProfessionalCertificatev.3_Badge20261218-20-zf5bm.pdf)**
 
 ### dbt
 - **[dbt Fundamentals](Certificates/dbt%20Fundamentals%20Badge.png)**
