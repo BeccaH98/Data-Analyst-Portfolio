@@ -32,6 +32,7 @@ Below will contain a repository to showcase the skills I have learnt and develop
     - [*Google Data Analytics Professional Certificate*](https://www.coursera.org/professional-certificates/google-data-analytics) - Coursera 
     - [*Essential Design Principles for Tableau*](https://www.coursera.org/learn/dataviz-design) - Coursera *(in progress)*
     - [*Expressway to Data Science: Python Programming Specialisation*](https://www.coursera.org/specializations/python-programming-data-science) - Coursera *(in progress)*
+    - [*Databases and SQL for Data Science with Python*](https://www.coursera.org/learn/sql-data-science) - Coursera *(in progress)*
 
 
 ## Portfolio Projects
